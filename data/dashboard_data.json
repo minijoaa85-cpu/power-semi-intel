@@ -1,7 +1,11 @@
 {
-  "lastUpdated": "2026-11-16T08:40:55.490797+09:00",
-  "currentWeek": "2026-W47",
+  "lastUpdated": "2026-11-23T05:58:59.953372+09:00",
+  "currentWeek": "2026-W48",
   "weeks": [
+    {
+      "code": "2026-W48",
+      "label": "2026년 11월 4주차"
+    },
     {
       "code": "2026-W47",
       "label": "2026년 11월 3주차"
@@ -99,9 +103,77 @@
         "title": "3. 재무·시장 지표 점검",
         "desc": "분기 실적 발표 시즌에는 data/dashboard_data.json의 financials 및 quarterlySeries 항목을 함께 업데이트할 수 있습니다."
       }
+    ],
+    "2026-W48": [
+      {
+        "icon": "fa-robot",
+        "color": "text-blue-400",
+        "title": "1. 2026년 11월 4주차 자동 수집 완료 (Gemini AI 한국어 요약)",
+        "desc": "신규 선진사/산업 뉴스 4건과 arXiv 최신 논문 3건이 자동으로 아카이브되었습니다."
+      },
+      {
+        "icon": "fa-microchip",
+        "color": "text-indigo-400",
+        "title": "2. 소자별 핵심 검토 포인트",
+        "desc": "선진사 동향 및 논문 탭에서 이번 주 태그(GaN/SiC/SJ-MOS/SGT)별 신규 항목을 필터링해 팀 미팅 안건으로 활용하세요."
+      },
+      {
+        "icon": "fa-chart-line",
+        "color": "text-emerald-400",
+        "title": "3. 재무·시장 지표 점검",
+        "desc": "분기 실적 발표 시즌에는 data/dashboard_data.json의 financials 및 quarterlySeries 항목을 함께 업데이트할 수 있습니다."
+      }
     ]
   },
   "news": [
+    {
+      "company": "Power Electronics News",
+      "tag": "GaN",
+      "title": "Vishay Adds 550-V and 600-V Capacitors to 259 PHM-SI Series",
+      "app": "전력변환 · 전장 · AI 서버",
+      "desc": "The 259 PHM-SI series gains 550 V and 600 V options to simplify DC bus designs and reduce component count in power converters.\nThe post Vishay Adds 550-V and 600-V Capacitors to 259 PHM-SI Series appeared first on Power Electronics News.",
+      "impact": "공정·소자 아키텍처 동향 트래킹 필요",
+      "url": "https://www.powerelectronicsnews.com/vishay-adds-550-v-and-600-v-capacitors-to-259-phm-si-series/",
+      "id": 1795381141447,
+      "week": "2026-W48",
+      "date": "2026-11-23"
+    },
+    {
+      "company": "Power Electronics News",
+      "tag": "SiC",
+      "title": "Electronica 2026: Nexperia Moves From Planar to Trench With 750-V SiC MOSFETs",
+      "app": "전력변환 · 전장 · AI 서버",
+      "desc": "Nexperia’s Sebastian Fahlbusch explains its shift to trench SiC and why 750-V MOSFETs suit TOLL packaging.\nThe post Electronica 2026: Nexperia Moves From Planar to Trench With 750-V SiC MOSFETs appeared first on Power Electronics News.",
+      "impact": "공정·소자 아키텍처 동향 트래킹 필요",
+      "url": "https://www.powerelectronicsnews.com/electronica-2026-nexperia-moves-from-planar-to-trench-with-750-v-sic-mosfets/",
+      "id": 1795381141446,
+      "week": "2026-W48",
+      "date": "2026-11-23"
+    },
+    {
+      "company": "Power Electronics News",
+      "tag": "GaN",
+      "title": "Electronica 2026: Nexperia’s Sub-Milliohm GaN Targets the Low-Voltage End of AI Power",
+      "app": "전력변환 · 전장 · AI 서버",
+      "desc": "Nexperia’s Roberto Crisafulli discusses sub-milliohm GaN FETs for AI power, robotics, packaging bottlenecks, and co-packaged drivers.\nThe post Electronica 2026: Nexperia’s Sub-Milliohm GaN Targets the Low-Voltage End of AI Power appeared fi...",
+      "impact": "공정·소자 아키텍처 동향 트래킹 필요",
+      "url": "https://www.powerelectronicsnews.com/electronica-2026-nexperias-sub-milliohm-gan-targets-the-low-voltage-end-of-ai-power/",
+      "id": 1795381141445,
+      "week": "2026-W48",
+      "date": "2026-11-23"
+    },
+    {
+      "company": "Power Electronics News",
+      "tag": "GaN",
+      "title": "Toshiba Introduces TCR5FF LDO Regulators in SOT-25 Package",
+      "app": "전력변환 · 전장 · AI 서버",
+      "desc": "The new 35-device TCR5FF LDO family delivers 91 dB ripple rejection and improved transient response for noise-sensitive circuits.\nThe post Toshiba Introduces TCR5FF LDO Regulators in SOT-25 Package appeared first on Power Electronics News.",
+      "impact": "공정·소자 아키텍처 동향 트래킹 필요",
+      "url": "https://www.powerelectronicsnews.com/toshiba-introduces-tcr5ff-ldo-regulators-in-sot-25-package/",
+      "id": 1795381141444,
+      "week": "2026-W48",
+      "date": "2026-11-23"
+    },
     {
       "company": "Power Electronics News",
       "tag": "GaN",
@@ -272,6 +344,48 @@
     }
   ],
   "papers": [
+    {
+      "device": "GaN",
+      "conference": "arXiv Preprint",
+      "title": "Tuning spreading transport in GaN HEMTs with an AlN space layer under non-equilibrium heating",
+      "authors": "Daosheng Tang, Rui Hu, Chen Ning et al.",
+      "bv": "-",
+      "ron_sp": "-",
+      "fom": "자동 수집(요약 참조)",
+      "arch": "Lateral spreading transport dominates near-junction heat dissipation in GaN high-electron-mobility transistors, yet thermal control has largely overlooked this geometry. It neither reaches the core AlGaN/GaN region nor, ...",
+      "reliability": "-",
+      "link": "http://arxiv.org/abs/2611.23866v1",
+      "id": "P_2026-W48_3",
+      "week": "2026-W48"
+    },
+    {
+      "device": "GaN",
+      "conference": "arXiv Preprint",
+      "title": "From real to synthetic: PSG-GAN learns sleep apnea signal dynamics for AI training",
+      "authors": "Riku Huttunen, Samu Kainulainen, Matias Rusanen et al.",
+      "bv": "-",
+      "ron_sp": "-",
+      "fom": "자동 수집(요약 참조)",
+      "arch": "Synthetic polysomnography (PSG) data has great potential in healthcare applications, for example in substituting real data that is sensitive and challenging to collect. Previous research on synthetic PSG data has been la...",
+      "reliability": "-",
+      "link": "http://arxiv.org/abs/2611.24436v1",
+      "id": "P_2026-W48_2",
+      "week": "2026-W48"
+    },
+    {
+      "device": "GaN",
+      "conference": "arXiv Preprint",
+      "title": "Design and Modeling of Graded Base III-Nitride HBTs for High-Frequency Applications",
+      "authors": "Md Saklain Morshed, Chandan Joishi, Ijaas Mohamed et al.",
+      "bv": "-",
+      "ron_sp": "-",
+      "fom": "자동 수집(요약 참조)",
+      "arch": "This work analyzes the high-frequency performance constraints of AlGaN/GaN heterojunction bipolar transistors (HBTs) and proposes a novel band-engineered graded base N-polar AlGaN/GaN HBT and evaluates the RF performance...",
+      "reliability": "-",
+      "link": "http://arxiv.org/abs/2611.24790v2",
+      "id": "P_2026-W48_1",
+      "week": "2026-W48"
+    },
     {
       "device": "SiC",
       "conference": "arXiv Preprint",
