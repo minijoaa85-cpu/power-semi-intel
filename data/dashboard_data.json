@@ -1,7 +1,11 @@
 {
-  "lastUpdated": "2026-11-23T08:38:21.270203+09:00",
-  "currentWeek": "2026-W48",
+  "lastUpdated": "2026-11-30T08:42:12.511554+09:00",
+  "currentWeek": "2026-W49",
   "weeks": [
+    {
+      "code": "2026-W49",
+      "label": "2026년 11월 5주차"
+    },
     {
       "code": "2026-W48",
       "label": "2026년 11월 4주차"
@@ -123,9 +127,77 @@
         "title": "3. 재무·시장 지표 점검",
         "desc": "분기 실적 발표 시즌에는 data/dashboard_data.json의 financials 및 quarterlySeries 항목을 함께 업데이트할 수 있습니다."
       }
+    ],
+    "2026-W49": [
+      {
+        "icon": "fa-robot",
+        "color": "text-blue-400",
+        "title": "1. 2026년 11월 5주차 자동 수집 완료 (Gemini AI 한국어 요약)",
+        "desc": "신규 선진사/산업 뉴스 4건과 arXiv 최신 논문 2건이 자동으로 아카이브되었습니다."
+      },
+      {
+        "icon": "fa-microchip",
+        "color": "text-indigo-400",
+        "title": "2. 소자별 핵심 검토 포인트",
+        "desc": "선진사 동향 및 논문 탭에서 이번 주 태그(GaN/SiC/SJ-MOS/SGT)별 신규 항목을 필터링해 팀 미팅 안건으로 활용하세요."
+      },
+      {
+        "icon": "fa-chart-line",
+        "color": "text-emerald-400",
+        "title": "3. 재무·시장 지표 점검",
+        "desc": "분기 실적 발표 시즌에는 data/dashboard_data.json의 financials 및 quarterlySeries 항목을 함께 업데이트할 수 있습니다."
+      }
     ]
   },
   "news": [
+    {
+      "company": "Power Electronics News",
+      "tag": "GaN",
+      "title": "200-mm Single-Crystal Diamond Opens New Perspective for Power Electronics",
+      "app": "전력변환 · 전장 · AI 서버",
+      "desc": "Diamond Foundry's 200-mm single-crystal diamond platform uses heteroepitaxy on iridium/YSZ/silicon, advancing wafer-scale diamond for power electronics.\nThe post 200-mm Single-Crystal Diamond Opens New Perspective for Power Electronics appe...",
+      "impact": "공정·소자 아키텍처 동향 트래킹 필요",
+      "url": "https://www.powerelectronicsnews.com/200-mm-single-crystal-diamond-opens-new-perspective-for-power-electronics/",
+      "id": 1795995733436,
+      "week": "2026-W49",
+      "date": "2026-11-30"
+    },
+    {
+      "company": "Power Electronics News",
+      "tag": "GaN",
+      "title": "Hands-on with the Texas Instruments TPS563200 Synchronous Buck Converter",
+      "app": "전력변환 · 전장 · AI 서버",
+      "desc": "Two bench tests on TI's TPS563200EVM-652 verify 1.05-V synchronous buck conversion and measure no-load line regulation.\nThe post Hands-on with the Texas Instruments TPS563200 Synchronous Buck Converter appeared first on Power Electronics Ne...",
+      "impact": "공정·소자 아키텍처 동향 트래킹 필요",
+      "url": "https://www.powerelectronicsnews.com/hands-on-with-the-texas-instruments-tps563200-synchronous-buck-converter/",
+      "id": 1795995733435,
+      "week": "2026-W49",
+      "date": "2026-11-30"
+    },
+    {
+      "company": "Power Electronics News",
+      "tag": "GaN",
+      "title": "Power Corner: Littelfuse’s Martin Schulz on Direct Liquid Cooling for Commercial-Vehicle Inverters",
+      "app": "전력변환 · 전장 · AI 서버",
+      "desc": "Littelfuse's Martin Schulz explains how a direct liquid cooling power module could extend truck inverter lifetime by 30x.\nThe post Power Corner: Littelfuse&#8217;s Martin Schulz on Direct Liquid Cooling for Commercial-Vehicle Inverters appe...",
+      "impact": "공정·소자 아키텍처 동향 트래킹 필요",
+      "url": "https://www.powerelectronicsnews.com/power-corner-littelfuses-martin-schulz-on-direct-liquid-cooling-for-commercial-vehicle-inverters/",
+      "id": 1795995733434,
+      "week": "2026-W49",
+      "date": "2026-11-30"
+    },
+    {
+      "company": "Power Electronics News",
+      "tag": "GaN",
+      "title": "Vishay Extends Safety-Certified MLCC Ratings to 305 VAC",
+      "app": "전력변환 · 전장 · AI 서버",
+      "desc": "The X1-certified MLCCs combine 305 VAC operation with 5 kV impulse capability for demanding power and EMI protection circuits.\nThe post Vishay Extends Safety-Certified MLCC Ratings to 305 VAC appeared first on Power Electronics News.",
+      "impact": "공정·소자 아키텍처 동향 트래킹 필요",
+      "url": "https://www.powerelectronicsnews.com/vishay-extends-safety-certified-mlcc-ratings-to-305-vac/",
+      "id": 1795995733433,
+      "week": "2026-W49",
+      "date": "2026-11-30"
+    },
     {
       "company": "Power Electronics News",
       "tag": "GaN",
@@ -344,6 +416,34 @@
     }
   ],
   "papers": [
+    {
+      "device": "GaN",
+      "conference": "arXiv Preprint",
+      "title": "Optical Motion Sensing for Piezoelectric-Resonator-Based Power Converters",
+      "authors": "Liyang Jin, Zhiyang Cao, Jun Ji et al.",
+      "bv": "45 V",
+      "ron_sp": "-",
+      "fom": "자동 수집(요약 참조)",
+      "arch": "Piezoelectric components present a promising alternative to conventional magnetics for miniaturized, high-frequency power converters. While high-Q piezoelectric resonators have demonstrated high efficiencies and large po...",
+      "reliability": "-",
+      "link": "http://arxiv.org/abs/2611.29035v1",
+      "id": "P_2026-W49_2",
+      "week": "2026-W49"
+    },
+    {
+      "device": "GaN",
+      "conference": "arXiv Preprint",
+      "title": "Physics-Guided Generative Modelling of Oxy-Combustion Flame Images: From Conditional LSGANs to Denoising Diffusion Models",
+      "authors": "Imane Er-rabhi, Gorkem Oztarlik, Jean Caudal et al.",
+      "bv": "-",
+      "ron_sp": "-",
+      "fom": "자동 수집(요약 참조)",
+      "arch": "Validating industrial oxy-combustion burner designs traditionally requires costly experimental campaigns in which each operating condition is physically reproduced on an instrumented rig and imaged via OH* chemiluminesce...",
+      "reliability": "-",
+      "link": "http://arxiv.org/abs/2611.34568v1",
+      "id": "P_2026-W49_1",
+      "week": "2026-W49"
+    },
     {
       "device": "GaN",
       "conference": "arXiv Preprint",
