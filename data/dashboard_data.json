@@ -1,7 +1,11 @@
 {
-  "lastUpdated": "2026-11-30T08:42:12.511554+09:00",
-  "currentWeek": "2026-W49",
+  "lastUpdated": "2026-12-07T08:41:14.297617+09:00",
+  "currentWeek": "2026-W50",
   "weeks": [
+    {
+      "code": "2026-W50",
+      "label": "2026년 12월 1주차"
+    },
     {
       "code": "2026-W49",
       "label": "2026년 11월 5주차"
@@ -147,9 +151,77 @@
         "title": "3. 재무·시장 지표 점검",
         "desc": "분기 실적 발표 시즌에는 data/dashboard_data.json의 financials 및 quarterlySeries 항목을 함께 업데이트할 수 있습니다."
       }
+    ],
+    "2026-W50": [
+      {
+        "icon": "fa-robot",
+        "color": "text-blue-400",
+        "title": "1. 2026년 12월 1주차 자동 수집 완료 (Gemini AI 한국어 요약)",
+        "desc": "신규 선진사/산업 뉴스 4건과 arXiv 최신 논문 3건이 자동으로 아카이브되었습니다."
+      },
+      {
+        "icon": "fa-microchip",
+        "color": "text-indigo-400",
+        "title": "2. 소자별 핵심 검토 포인트",
+        "desc": "선진사 동향 및 논문 탭에서 이번 주 태그(GaN/SiC/SJ-MOS/SGT)별 신규 항목을 필터링해 팀 미팅 안건으로 활용하세요."
+      },
+      {
+        "icon": "fa-chart-line",
+        "color": "text-emerald-400",
+        "title": "3. 재무·시장 지표 점검",
+        "desc": "분기 실적 발표 시즌에는 data/dashboard_data.json의 financials 및 quarterlySeries 항목을 함께 업데이트할 수 있습니다."
+      }
     ]
   },
   "news": [
+    {
+      "company": "Power Electronics News",
+      "tag": "GaN",
+      "title": "Power Corner: Empower’s Mukund Krishna on IVRs, Silicon Capacitors, and Vertical Power",
+      "app": "전력변환 · 전장 · AI 서버",
+      "desc": "Now part of ADI, Empower's Mukund Krishna explains how FinFast IVRs and ECAPs reshape AI power delivery.\nThe post Power Corner: Empower&#8217;s Mukund Krishna on IVRs, Silicon Capacitors, and Vertical Power  appeared first on Power Electron...",
+      "impact": "공정·소자 아키텍처 동향 트래킹 필요",
+      "url": "https://www.powerelectronicsnews.com/power-corner-empowers-mukund-krishna-on-ivrs-silicon-capacitors-and-vertical-power/",
+      "id": 1796600476483,
+      "week": "2026-W50",
+      "date": "2026-12-07"
+    },
+    {
+      "company": "Power Electronics News",
+      "tag": "SiC",
+      "title": "TDK Expands i1C DC-DC Converter Series for Physical AI Systems",
+      "app": "전력변환 · 전장 · AI 서버",
+      "desc": "TDK adds two buck-boost converters to its i1C series, offering up to 300W output and 98% efficiency for compact battery-powered systems.\nThe post TDK Expands i1C DC-DC Converter Series for Physical AI Systems appeared first on Power Electro...",
+      "impact": "공정·소자 아키텍처 동향 트래킹 필요",
+      "url": "https://www.powerelectronicsnews.com/tdk-expands-i1c-dc-dc-converter-series-for-physical-ai-systems/",
+      "id": 1796600476482,
+      "week": "2026-W50",
+      "date": "2026-12-07"
+    },
+    {
+      "company": "Power Electronics News",
+      "tag": "SiC",
+      "title": "Electronica 2026: Onsemi Takes on Trench For SiC",
+      "app": "전력변환 · 전장 · AI 서버",
+      "desc": "Onsemi discuss EliteSiC M4, the company's first trench-based SiC platform, and its roadmap for EV traction inverters and AI data centers.\nThe post Electronica 2026: Onsemi Takes on Trench For SiC appeared first on Power Electronics News.",
+      "impact": "공정·소자 아키텍처 동향 트래킹 필요",
+      "url": "https://www.powerelectronicsnews.com/electronica-2026-onsemi-takes-on-trench-for-sic/",
+      "id": 1796600476481,
+      "week": "2026-W50",
+      "date": "2026-12-07"
+    },
+    {
+      "company": "Power Electronics News",
+      "tag": "SiC",
+      "title": "Smart Coils Balance Voltage Stress in SiC-Driven Motors, PCIM India 2026, Rotor Accuracy Drives Motor Performance: Power Electronics Week Insights",
+      "app": "전력변환 · 전장 · AI 서버",
+      "desc": "Here’s a RoundUp of this week’s must-read articles – we’ll delve into the latest developments on Smart Coils Balance Voltage Stress in SiC-Driven Motors, PCIM India 2026, and Rotor Accuracy Drives Motor Performance!\nThe post Smart Coils Bal...",
+      "impact": "공정·소자 아키텍처 동향 트래킹 필요",
+      "url": "https://www.powerelectronicsnews.com/smart-coils-balance-voltage-stress-in-sic-driven-motors-pcim-india-2026-rotor-accuracy-drives-motor-performance-power-electronics-week-insights/",
+      "id": 1796600476480,
+      "week": "2026-W50",
+      "date": "2026-12-07"
+    },
     {
       "company": "Power Electronics News",
       "tag": "GaN",
@@ -416,6 +488,48 @@
     }
   ],
   "papers": [
+    {
+      "device": "GaN",
+      "conference": "arXiv Preprint",
+      "title": "Reconfigurable-Aperture Codebooks and Joint Beam Training for Pinching-Antenna Systems",
+      "authors": "Cong Yu, Wei Chen, Xu Gan et al.",
+      "bv": "-",
+      "ron_sp": "-",
+      "fom": "자동 수집(요약 참조)",
+      "arch": "Pinching-antenna systems (PASS) enable flexible aperture reconfiguration by adjusting both the positions and number of active pinching antennas (PAs). Such flexibility gives rise to configuration-dependent spatial covera...",
+      "reliability": "-",
+      "link": "http://arxiv.org/abs/2611.39506v1",
+      "id": "P_2026-W50_3",
+      "week": "2026-W50"
+    },
+    {
+      "device": "SiC",
+      "conference": "arXiv Preprint",
+      "title": "WorldLifter: Photorealistic, Controllable, and Physics-Grounded Scene Generation from a Single Image",
+      "authors": "Lifu Wei, Songhe Wang, Shixun Huang et al.",
+      "bv": "-",
+      "ron_sp": "-",
+      "fom": "자동 수집(요약 참조)",
+      "arch": "Scaling robot learning requires large amounts of visual experience paired with robot actions, yet collecting such data in the real world is costly and difficult to scale. Physics simulators offer controllable interaction...",
+      "reliability": "-",
+      "link": "http://arxiv.org/abs/2612.00969v2",
+      "id": "P_2026-W50_2",
+      "week": "2026-W50"
+    },
+    {
+      "device": "GaN",
+      "conference": "arXiv Preprint",
+      "title": "Breaking the Rubric Ceiling: BiLevel Solution-Rubric Co-Evolution for Non-Verifiable Tasks",
+      "authors": "Jingcheng Liang, Seungyeon Jwa, Zhecheng Sheng et al.",
+      "bv": "-",
+      "ron_sp": "-",
+      "fom": "자동 수집(요약 참조)",
+      "arch": "LLM-driven evolutionary search has achieved substantial progress on open-ended tasks with computable objectives. For non-verifiable open-ended tasks, however, solution quality cannot be measured directly, motivating the ...",
+      "reliability": "-",
+      "link": "http://arxiv.org/abs/2612.05418v1",
+      "id": "P_2026-W50_1",
+      "week": "2026-W50"
+    },
     {
       "device": "GaN",
       "conference": "arXiv Preprint",
